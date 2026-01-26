@@ -517,6 +517,31 @@
     }
     .wa-float span{display:block; font-size:13px; color: var(--muted)}
     .wa-float b{display:block; font-size:14px; color: var(--text)}
+
+    /* ===== Mobile refinements (phones) ===== */
+    /* Keep desktop exactly as-is; only tighten small screens */
+    .actions{flex-wrap:wrap; justify-content:flex-end}
+    @media (max-width: 520px){
+      .hide-sm{display:none !important;}
+      .container{padding:0 14px;}
+      .nav{padding:12px 0;}
+      .brand h1{font-size:16px;}
+      .brand small{font-size:11px;}
+      .actions{gap:8px;}
+      .btn{padding:10px 12px; border-radius:12px; font-size:13px;}
+      .hero{padding: 24px 0 6px;}
+      .hero-left{padding: 22px 18px;}
+      .hero-card{min-height:auto;}
+      .hero h2{font-size: 34px;}
+      .hero p{font-size: 15px;}
+      .hero-cta .btn{flex: 1 1 100%; justify-content:center;}
+      section{padding: 34px 0;}
+      .section-head h3{font-size: 26px;}
+      .avatar{width:140px; height:140px; margin:18px auto 10px;}
+      .wa-float{right:12px; bottom:12px; padding:10px 12px;}
+      .wa-float .icon{width:34px; height:34px;}
+    }
+
   </style>
 </head>
 
@@ -559,7 +584,7 @@
         </nav>
 
         <div class="actions">
-          <a class="btn" href="#contato">Solicitar atendimento</a>
+          <a class="btn hide-sm" href="#contato">Solicitar atendimento</a>
           <button class="btn burger" id="burger" type="button" aria-label="Abrir menu">☰</button>
           <a class="btn primary js-whats" href="#" data-wa-text="Olá! Gostaria de agendar um atendimento com a Plena Advocacia.">WhatsApp</a>
         </div>
